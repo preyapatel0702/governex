@@ -16,7 +16,7 @@ GOVERNEX explores these questions through an interactive simulation of a fiction
 
 ## Problem Statement
 
-**AH-06 — AI-Driven Autocracy: Multi-Agent Simulation**
+**AI-Driven Autocracy: Multi-Agent Simulation**
 
 The project focuses on exploring potential governance risks associated with autonomous AI administrations, particularly:
 
